@@ -1,0 +1,44 @@
+.retailer-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 2px solid red;
+    min-height: 150px;
+}
+
+.offer-details {
+    display: flex;
+    flex-direction: column;
+}
+
+.retailer-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.store-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.store-card {
+    display: grid;
+    grid-template-columns: 1.2fr 1.5fr auto;
+    align-items: center;
+    gap: 24px;
+}
+
+.store-details {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+.similar-products-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}

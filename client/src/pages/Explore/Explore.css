@@ -1,0 +1,69 @@
+.explore-page {
+    padding: 25px 30px;
+}
+
+.search-area{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.search-area input {
+    width: 60%;
+}
+
+.results-layout {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 25px;
+    width: 100%;
+}
+
+.filters-sidebar {
+    display: flex;
+    flex-direction: column;
+    width: 250px;
+    gap: 20px;
+}
+
+.category,
+.brand,
+.price-range,
+.customer-rating {
+    display: flex;
+    flex-direction: column;
+}
+
+.filter-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.price-inputs {
+    display: flex;
+}
+
+.price-inputs input {
+    width: 100%;
+    min-width: 0;
+}
+
+.product-results {
+    flex: 1;
+}
+
+.product-grid{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.results-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
